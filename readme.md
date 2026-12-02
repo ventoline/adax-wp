@@ -1,1 +1,1 @@
-ada x wrodpress rebuild
+ada x wordpress rebuild
